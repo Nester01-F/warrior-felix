@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://warriorfelix.vercel.app/sitemap.xml
